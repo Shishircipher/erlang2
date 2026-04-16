@@ -1,12 +1,17 @@
 -module(ex9).
--export([start/0, send_message/2]).
+-export([start/0, listener/0]).
 
 start() ->
-    spawn(?MODULE, send_message, [self(), "Hello"]).
-
-send_message(Pid, Message) ->
-    Pid ! {self(), Message},
+    Pid2 = spawn(?MODULE, listener, []),
+    Pid2 ! {self(), "Hello from Process 1"},
     receive
-        {Pid, Reply} ->
-            io:format("Received reply: ~p~n", [Reply])
+        {Pid2, Ack} ->
+            io:format("Process 1 received: ~p~n", [Ack])
+    end.
+
+listener() ->
+    receive
+        {From, Message} ->
+            io:format("Process 2 received: ~p~n", [Message]),
+            From ! {self(), "ACK: message received"}
     end.
