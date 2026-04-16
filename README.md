@@ -42,16 +42,16 @@ example by code -  [./ex1/spawn_ex1.erl](./ex1/spawn_ex1.erl)
 
 8.  which is build tools used in erlang and give its commands?
     rebar3 is the build tool used in erlang. 
-    commands - 
-    rebar3 compile - compile the project
-    rebar3 clean - clean the project
-    rebar3 shell - start the erlang shell
-    rebar3 eunit - run the eunit tests
-    rebar3 ct - run the common test tests
-    rebar3 release - create a release
-    rebar3 xref - check for cross references
-    rebar3 edoc - generate documentation
-    rebar3 dialyzer - check for type errors
+    commands - \n
+    rebar3 compile - compile the project \n
+    rebar3 clean - clean the project \n
+    rebar3 shell - start the erlang shell \n
+    rebar3 eunit - run the eunit tests \n
+    rebar3 ct - run the common test tests \n
+    rebar3 release - create a release \n
+    rebar3 xref - check for cross references \n
+    rebar3 edoc - generate documentation \n
+    rebar3 dialyzer - check for type errors \n
     rebar3 cover - generate coverage report
 
 9. Write a simple Erlang program where two processes send and receive messages from each other. The first process sends a message to the second process, and the second process replies back with an acknowledgment. 
